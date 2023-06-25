@@ -7,11 +7,11 @@ Controller buttons works as normal.
 * STEAM + Menu: WIN + TAB
 * STEAM + A: RETURN
 * STEAM + B: ESCAPE
-* STEAM + B (Hold 1 second): LEFT ALT + F4
-* STEAM + B (Hold 3 seconds): Kill foreground process
+* STEAM + B (hold 1 second): LEFT ALT + F4
+* STEAM + B (hold 3 seconds): Kill foreground process
 * STEAM + X: Show keyboard
 * STEAM + Y: Left WIN + PRINTSCREEN
-* STEAM + Y (Hold 1 second): PRINTSCREEN
+* STEAM + Y (hold 1 second): PRINTSCREEN
 
 Back panel buttons can be editted in settings, any other key or key combination skipped.
 
