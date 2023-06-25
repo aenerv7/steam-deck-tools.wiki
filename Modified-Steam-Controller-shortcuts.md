@@ -1,4 +1,6 @@
 Controller buttons works as normal.
+Right touch pad simulates mouse movement and left click.
+Left touch pad simulates scroll and right click.
 
 * STEAM: Xbox key
 * 3 dots: Show keyboard
