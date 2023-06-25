@@ -15,4 +15,4 @@ Controller buttons works as normal.
 
 Back panel buttons can be editted in settings, any other key or key combination skipped.
 
-Original shorcuts list can be found here: [Steam Controller - Shorcuts](https://steam-deck-tools.ayufan.dev/shortcuts)
+Original shorcuts can be found here: [Steam Controller - Shorcuts](https://steam-deck-tools.ayufan.dev/shortcuts)
