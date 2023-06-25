@@ -1,6 +1,6 @@
-# Welcome to the forked steam-deck-tools repo wiki!
+Welcome to the forked steam-deck-tools repo wiki!
 
-## Modified Steam Controller shortcuts
+# Modified Steam Controller shortcuts
 
 * Controller buttons works as normal
 * Right touch pad simulates mouse movement and left click
